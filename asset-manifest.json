@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Joke-Generator-React/static/css/main.204e6b9d.css",
+    "main.js": "/Joke-Generator-React/static/js/main.ab844e78.js",
+    "static/js/453.22e1db7b.chunk.js": "/Joke-Generator-React/static/js/453.22e1db7b.chunk.js",
+    "index.html": "/Joke-Generator-React/index.html",
+    "main.204e6b9d.css.map": "/Joke-Generator-React/static/css/main.204e6b9d.css.map",
+    "main.ab844e78.js.map": "/Joke-Generator-React/static/js/main.ab844e78.js.map",
+    "453.22e1db7b.chunk.js.map": "/Joke-Generator-React/static/js/453.22e1db7b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.204e6b9d.css",
+    "static/js/main.ab844e78.js"
+  ]
+}
